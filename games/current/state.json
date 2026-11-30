@@ -2,13 +2,13 @@
   "version": 1,
   "gameNumber": 1,
   "startedAt": "2026-11-30T16:32:53.106Z",
-  "currentTeam": "laranja",
-  "dice": 1,
-  "turn": 0,
+  "currentTeam": "preto",
+  "dice": 2,
+  "turn": 1,
   "teams": {
     "laranja": {
       "pieces": [
-        0,
+        1,
         0,
         0,
         0,
@@ -29,10 +29,12 @@
       ]
     }
   },
-  "players": {},
+  "players": {
+    "JoaoPedroAmaral": "laranja"
+  },
   "stats": {
     "laranja": {
-      "moves": 0,
+      "moves": 1,
       "captures": 0,
       "rosettes": 0
     },
@@ -48,8 +50,16 @@
       "at": "2026-11-30T16:32:53.106Z",
       "team": "laranja",
       "text": "Partida 1 começou. Os Laranjinhas abrem o jogo."
+    },
+    {
+      "turn": 1,
+      "at": "2026-11-30T16:49:20.198Z",
+      "team": "laranja",
+      "text": "JoaoPedroAmaral moveu um gatinho laranja para a casa 1 (dado 1).",
+      "player": "JoaoPedroAmaral",
+      "issue": 1
     }
   ],
   "archive": [],
-  "lastIssue": null
+  "lastIssue": 1
 }

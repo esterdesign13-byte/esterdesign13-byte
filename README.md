@@ -31,18 +31,18 @@ são gatinhos: um time laranja e um time preto correm pelo mesmo corredor, captu
 Cada jogada é uma issue, e a cada issue o tabuleiro abaixo é redesenhado.
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/esterdesign13-byte/esterdesign13-byte/main/games/current/board.g1-t0.svg" alt="Tabuleiro da Corrida dos Gatinhos, partida 1" width="100%">
+  <img src="https://raw.githubusercontent.com/esterdesign13-byte/esterdesign13-byte/main/games/current/board.g1-t1.svg" alt="Tabuleiro da Corrida dos Gatinhos, partida 1" width="100%">
 </p>
 
-**Partida #1** · 0 jogadores · 0 jogadas · Placar: Laranjinhas 0 × 0 Pretinhos
+**Partida #1** · 1 jogador · 1 jogada · Placar: Laranjinhas 0 × 0 Pretinhos
 
-#### É a vez dos Laranjinhas — dado 1
+#### É a vez dos Pretinhos — dado 2
 
 Qualquer pessoa com conta no GitHub pode jogar. A primeira jogada entra você no time da vez.
 
 | Jogada | Enviar |
 | :--- | :---: |
-| Colocar um gatinho novo na casa 1 | [jogar](https://github.com/esterdesign13-byte/esterdesign13-byte/issues/new?title=gato-1%400&body=Clique+em+%22Create%22+para+enviar+esta+jogada.+N%C3%A3o+precisa+editar+nada.) |
+| Colocar um gatinho novo na casa 2 | [jogar](https://github.com/esterdesign13-byte/esterdesign13-byte/issues/new?title=gato-2%400&body=Clique+em+%22Create%22+para+enviar+esta+jogada.+N%C3%A3o+precisa+editar+nada.) |
 
 <details>
 <summary><b>Como jogar</b></summary>
@@ -57,7 +57,7 @@ Cada time tem 7 gatinhos. O dado é rolado sozinho a cada turno e vale de 0 a 4.
 6. Quem tiver todos os gatinhos ascendidos primeiro vence. Depois da vitória, uma partida nova começa sozinha.
 7. Quem joga pela primeira vez entra no time da vez e fica nele até o fim da partida.
 
-Dado atual: **1**. Vez dos **Laranjinhas**.
+Dado atual: **2**. Vez dos **Pretinhos**.
 
 </details>
 
@@ -69,11 +69,11 @@ Dado atual: **1**. Vez dos **Laranjinhas**.
     <th>Pretinhos</th>
   </tr>
   <tr>
-    <td>0 jogadores · 0 de 7 ascenderam</td>
+    <td>1 jogador · 0 de 7 ascenderam</td>
     <td>0 jogadores · 0 de 7 ascenderam</td>
   </tr>
   <tr>
-    <td>ninguém ainda</td>
+    <td><a href="https://github.com/JoaoPedroAmaral"><img src="https://github.com/JoaoPedroAmaral.png?size=24" width="24" height="24" alt=""> JoaoPedroAmaral</a></td>
     <td>ninguém ainda</td>
   </tr>
 </table>
@@ -82,6 +82,7 @@ Dado atual: **1**. Vez dos **Laranjinhas**.
 
 | Quando | Jogada | Time | O que aconteceu | Issue |
 | :--- | :---: | :--- | :--- | :---: |
+| 30 de nov. de 2026, 13:49 (Brasília) | 1 | Laranjinhas | JoaoPedroAmaral moveu um gatinho laranja para a casa 1 (dado 1). | [#1](https://github.com/esterdesign13-byte/esterdesign13-byte/issues/1) |
 | 30 de nov. de 2026, 13:32 (Brasília) | — | Laranjinhas | Partida 1 começou. Os Laranjinhas abrem o jogo. | — |
 
 #### Partidas anteriores
