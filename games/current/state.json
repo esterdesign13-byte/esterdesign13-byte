@@ -2,9 +2,9 @@
   "version": 1,
   "gameNumber": 1,
   "startedAt": "2026-11-30T16:32:53.106Z",
-  "currentTeam": "preto",
-  "dice": 2,
-  "turn": 1,
+  "currentTeam": "laranja",
+  "dice": 3,
+  "turn": 2,
   "teams": {
     "laranja": {
       "pieces": [
@@ -19,7 +19,7 @@
     },
     "preto": {
       "pieces": [
-        0,
+        2,
         0,
         0,
         0,
@@ -30,7 +30,8 @@
     }
   },
   "players": {
-    "JoaoPedroAmaral": "laranja"
+    "JoaoPedroAmaral": "laranja",
+    "esterdesign13-byte": "preto"
   },
   "stats": {
     "laranja": {
@@ -39,7 +40,7 @@
       "rosettes": 0
     },
     "preto": {
-      "moves": 0,
+      "moves": 1,
       "captures": 0,
       "rosettes": 0
     }
@@ -58,8 +59,16 @@
       "text": "JoaoPedroAmaral moveu um gatinho laranja para a casa 1 (dado 1).",
       "player": "JoaoPedroAmaral",
       "issue": 1
+    },
+    {
+      "turn": 2,
+      "at": "2026-11-30T16:50:14.114Z",
+      "team": "preto",
+      "text": "esterdesign13-byte moveu um gatinho preto para a casa 2 (dado 2).",
+      "player": "esterdesign13-byte",
+      "issue": 3
     }
   ],
   "archive": [],
-  "lastIssue": 1
+  "lastIssue": 3
 }
