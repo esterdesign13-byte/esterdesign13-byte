@@ -31,10 +31,10 @@ são gatinhos: um time laranja e um time preto correm pelo mesmo corredor, captu
 Cada jogada é uma issue, e a cada issue o tabuleiro abaixo é redesenhado.
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/esterdesign13-byte/esterdesign13-byte/main/games/current/board.g1-t2.svg" alt="Tabuleiro da Corrida dos Gatinhos, partida 1" width="100%">
+  <img src="https://raw.githubusercontent.com/esterdesign13-byte/esterdesign13-byte/main/games/current/board.g1-t3.svg" alt="Tabuleiro da Corrida dos Gatinhos, partida 1" width="100%">
 </p>
 
-**Partida #1** · 2 jogadores · 2 jogadas · Placar: Laranjinhas 0 × 0 Pretinhos
+**Partida #1** · 2 jogadores · 3 jogadas · Placar: Laranjinhas 0 × 0 Pretinhos
 
 #### É a vez dos Laranjinhas — dado 3
 
@@ -42,7 +42,7 @@ Qualquer pessoa com conta no GitHub pode jogar. A primeira jogada entra você no
 
 | Jogada | Enviar |
 | :--- | :---: |
-| Mover o gatinho da casa 1 para a casa 4 | [jogar](https://github.com/esterdesign13-byte/esterdesign13-byte/issues/new?title=gato-3%401&body=Clique+em+%22Create%22+para+enviar+esta+jogada.+N%C3%A3o+precisa+editar+nada.) |
+| Mover o gatinho da casa 4 para a casa 7 | [jogar](https://github.com/esterdesign13-byte/esterdesign13-byte/issues/new?title=gato-3%404&body=Clique+em+%22Create%22+para+enviar+esta+jogada.+N%C3%A3o+precisa+editar+nada.) |
 | Colocar um gatinho novo na casa 3 | [jogar](https://github.com/esterdesign13-byte/esterdesign13-byte/issues/new?title=gato-3%400&body=Clique+em+%22Create%22+para+enviar+esta+jogada.+N%C3%A3o+precisa+editar+nada.) |
 
 <details>
@@ -83,6 +83,7 @@ Dado atual: **3**. Vez dos **Laranjinhas**.
 
 | Quando | Jogada | Time | O que aconteceu | Issue |
 | :--- | :---: | :--- | :--- | :---: |
+| 30 de nov. de 2026, 13:52 (Brasília) | 3 | Laranjinhas | JoaoPedroAmaral moveu um gatinho laranja da casa 1 para a casa 4 (dado 3) e ganhou um turno extra na roseta. | [#4](https://github.com/esterdesign13-byte/esterdesign13-byte/issues/4) |
 | 30 de nov. de 2026, 13:50 (Brasília) | 2 | Pretinhos | esterdesign13-byte moveu um gatinho preto para a casa 2 (dado 2). | [#3](https://github.com/esterdesign13-byte/esterdesign13-byte/issues/3) |
 | 30 de nov. de 2026, 13:49 (Brasília) | 1 | Laranjinhas | JoaoPedroAmaral moveu um gatinho laranja para a casa 1 (dado 1). | [#1](https://github.com/esterdesign13-byte/esterdesign13-byte/issues/1) |
 | 30 de nov. de 2026, 13:32 (Brasília) | — | Laranjinhas | Partida 1 começou. Os Laranjinhas abrem o jogo. | — |

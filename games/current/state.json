@@ -4,11 +4,11 @@
   "startedAt": "2026-11-30T16:32:53.106Z",
   "currentTeam": "laranja",
   "dice": 3,
-  "turn": 2,
+  "turn": 3,
   "teams": {
     "laranja": {
       "pieces": [
-        1,
+        4,
         0,
         0,
         0,
@@ -35,9 +35,9 @@
   },
   "stats": {
     "laranja": {
-      "moves": 1,
+      "moves": 2,
       "captures": 0,
-      "rosettes": 0
+      "rosettes": 1
     },
     "preto": {
       "moves": 1,
@@ -67,8 +67,16 @@
       "text": "esterdesign13-byte moveu um gatinho preto para a casa 2 (dado 2).",
       "player": "esterdesign13-byte",
       "issue": 3
+    },
+    {
+      "turn": 3,
+      "at": "2026-11-30T16:52:15.693Z",
+      "team": "laranja",
+      "text": "JoaoPedroAmaral moveu um gatinho laranja da casa 1 para a casa 4 (dado 3) e ganhou um turno extra na roseta.",
+      "player": "JoaoPedroAmaral",
+      "issue": 4
     }
   ],
   "archive": [],
-  "lastIssue": 3
+  "lastIssue": 4
 }
