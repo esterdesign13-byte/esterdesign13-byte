@@ -2,13 +2,13 @@
   "version": 1,
   "gameNumber": 1,
   "startedAt": "2026-11-30T16:32:53.106Z",
-  "currentTeam": "laranja",
-  "dice": 2,
-  "turn": 5,
+  "currentTeam": "preto",
+  "dice": 3,
+  "turn": 6,
   "teams": {
     "laranja": {
       "pieces": [
-        4,
+        6,
         3,
         0,
         0,
@@ -35,7 +35,7 @@
   },
   "stats": {
     "laranja": {
-      "moves": 3,
+      "moves": 4,
       "captures": 0,
       "rosettes": 1
     },
@@ -91,8 +91,16 @@
       "text": "esterdesign13-byte moveu um gatinho preto para a casa 1 (dado 1).",
       "player": "esterdesign13-byte",
       "issue": 6
+    },
+    {
+      "turn": 6,
+      "at": "2026-11-30T16:54:55.868Z",
+      "team": "laranja",
+      "text": "JoaoPedroAmaral moveu um gatinho laranja da casa 4 para a casa 6 (dado 2).",
+      "player": "JoaoPedroAmaral",
+      "issue": 7
     }
   ],
   "archive": [],
-  "lastIssue": 6
+  "lastIssue": 7
 }
