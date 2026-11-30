@@ -1,0 +1,6 @@
+node_modules/
+dist/
+docs/
+*.log
+.DS_Store
+games/current/board.preview.svg
